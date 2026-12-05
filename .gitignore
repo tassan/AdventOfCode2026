@@ -6,3 +6,6 @@ riderModule.iml
 .idea/
 *.user
 TestResults/
+
+# Advent of Code asks not to publish puzzle inputs
+assets/**/input.txt

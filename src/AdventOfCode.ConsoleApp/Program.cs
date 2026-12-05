@@ -1,5 +1,6 @@
 using System.Diagnostics;
 using AdventOfCode;
+using AdventOfCode.Inputs;
 
 // Usage:
 //   dotnet run --project src/AdventOfCode.ConsoleApp              -> runs every day that has an input file
@@ -20,7 +21,7 @@ foreach (var day in days)
         continue;
     }
 
-    var input = Input.Read(day.Day, file);
+    var input = day.ReadInput(file);
     Run(day.Day, 1, () => day.Part1(input));
     Run(day.Day, 2, () => day.Part2(input));
 }

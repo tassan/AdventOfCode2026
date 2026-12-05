@@ -1,4 +1,5 @@
 using AdventOfCode.Days;
+using AdventOfCode.Inputs;
 
 namespace AdventOfCode.Tests.Days;
 

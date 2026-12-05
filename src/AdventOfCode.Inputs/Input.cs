@@ -1,4 +1,4 @@
-namespace AdventOfCode;
+namespace AdventOfCode.Inputs;
 
 /// <summary>
 /// Locates puzzle input files under <c>assets/day{N}/</c> at the repository root.

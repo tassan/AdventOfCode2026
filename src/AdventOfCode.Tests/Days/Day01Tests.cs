@@ -1,19 +1,33 @@
 using AdventOfCode.Days;
-using AdventOfCode.Inputs;
 
 namespace AdventOfCode.Tests.Days;
 
-// Template: copy this file for each day. Paste the puzzle's example into
-// assets/day1/example.txt and fill in the expected answers.
 public class Day01Tests
 {
     private readonly Day01 _day = new();
 
-    [Fact(Skip = "Fill in example and expected answer")]
-    public void Part1_Example() =>
-        Assert.Equal("TODO", _day.Part1(Input.Read(1, "example.txt")).ToString());
+    // Occurrences: 57×6, 43×5, 76×4, 78×3, 45×2, 55×1
+    private static readonly int[] Example =
+    [
+        57, 57, 55, 57,
+        76, 78, 57, 45,
+        43, 78, 43, 76,
+        43, 78, 57, 45,
+        57, 76, 43, 43,
+        76
+    ];
 
-    [Fact(Skip = "Fill in example and expected answer")]
-    public void Part2_Example() =>
-        Assert.Equal("TODO", _day.Part2(Input.Read(1, "example.txt")).ToString());
+    private static string ExampleInput => string.Join('\n', Example);
+
+    [Fact]
+    public void Part1_Example_MultipliesTheThreeMostFrequentNumbers() =>
+        Assert.Equal(57L * 43 * 76, _day.Part1(ExampleInput)); // 186276
+
+    [Fact]
+    public void Part2_Example_MultipliesTheThreeLeastFrequentNumbers() =>
+        Assert.Equal(55L * 45 * 78, _day.Part2(ExampleInput)); // 193050
+
+    [Fact]
+    public void Part1_SingleRepeatedNumber_ReturnsThatNumber() =>
+        Assert.Equal(7L, _day.Part1("7\n7\n7"));
 }
